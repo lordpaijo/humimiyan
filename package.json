@@ -1,0 +1,25 @@
+{
+  "name": "humimiyan",
+  "version": "1.0.0",
+  "description": "iyan's soil humidity monitoring web.",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/lordpaijo/humimiyan.git"
+  },
+  "keywords": [
+    "humidity"
+  ],
+  "author": "LordPaijo (Iyan)",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/lordpaijo/humimiyan/issues"
+  },
+  "homepage": "https://github.com/lordpaijo/humimiyan#readme",
+  "dependencies": {
+    "firebase": "^12.2.1"
+  }
+}

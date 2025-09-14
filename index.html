@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Humimiyan - Soil Moisture Monitor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="header">
+      <h1>Humimiyan</h1>
+      <p>Smart Soil Moisture Monitoring System</p>
+    </div>
+
+    <div class="monitor" id="monitor">
+      <div class="monitor-title">Soil Moisture Level</div>
+      <div class="loading" id="loadingIndicator">Fetching Data...</div>
+      <div id="moistureData" style="display: none">
+        <div class="moisture-display">
+          <span class="moisture-value" id="moistureValue">--</span>
+          <span class="moisture-unit">%</span>
+        </div>
+        <div class="status-indicator" id="statusIndicator">
+          <span id="statusIcon">📊</span>
+          <span id="statusText">Analyzing...</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>
+        Real-time monitoring • Last updated: <span id="lastUpdated">--</span>
+      </p>
+    </div>
+    <script src="script.js" type="module"></script>
+  </body>
+</html>
